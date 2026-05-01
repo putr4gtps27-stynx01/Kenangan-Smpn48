@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/smpn48/"
+title = "SMPN 48 Makassar"
+version = "1.0.0"
+id = "artifacts/smpn48"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/smpn48/" ]
+localPort = 22613
+
+[services.development]
+run = "pnpm --filter @workspace/smpn48 run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/smpn48", "run", "build" ]
+publicDir = "artifacts/smpn48/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22613"
+BASE_PATH = "/smpn48/"

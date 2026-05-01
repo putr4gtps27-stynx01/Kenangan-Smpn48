@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "8bzAw6DBw0hxFjI52wqbn"
+uri = "file://artifacts/smpn48/src/assets/hero-bg.png"
+type = "image"
+title = "Hero background sunset"
+
+[[generated]]
+id = "Tm8kVeg9mQimSWWjNIdSX"
+uri = "file://artifacts/smpn48/src/assets/gallery-1.png"
+type = "image"
+title = "Classroom golden hour"
+
+[[generated]]
+id = "p0yVLKqQJ5CJxmx9gwCsT"
+uri = "file://artifacts/smpn48/src/assets/gallery-2.png"
+type = "image"
+title = "School courtyard tropical"
+
+[[generated]]
+id = "Do1IJZl7jxaPMpsrgo9Nn"
+uri = "file://artifacts/smpn48/src/assets/gallery-3.png"
+type = "image"
+title = "Graduation details"
