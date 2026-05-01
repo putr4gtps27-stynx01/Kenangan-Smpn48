@@ -20,7 +20,7 @@ export default function AdminLogin() {
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (password === "admin48") {
+    if (password === "adminstynx27#") {
       localStorage.setItem("admin_authed", "true");
       setLocation("/admin/dashboard");
       toast({ title: "Berhasil", description: "Selamat datang di panel admin." });
