@@ -91,15 +91,19 @@ export default function Home() {
             <span className={isScrolled ? "text-foreground" : "text-white drop-shadow-md"}>Makassar</span>
           </Link>
           
-          <div className="hidden md:flex items-center gap-6">
-            <a href="#profil" onClick={(e) => scrollToSection(e, "profil")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Profil</a>
-            <a href="#kenangan" onClick={(e) => scrollToSection(e, "kenangan")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Kenangan</a>
-            <a href="#jadwal" onClick={(e) => scrollToSection(e, "jadwal")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Jadwal</a>
-            <a href="#pesan" onClick={(e) => scrollToSection(e, "pesan")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Pesan</a>
-            {announcements.length > 0 && (
-              <a href="#pengumuman" onClick={(e) => scrollToSection(e, "pengumuman")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Info</a>
-            )}
-            <Link href="/admin" className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Admin</Link>
+          <div className="flex items-center gap-4 md:gap-6">
+            <div className="hidden md:flex items-center gap-6">
+              <a href="#profil" onClick={(e) => scrollToSection(e, "profil")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Profil</a>
+              <a href="#kenangan" onClick={(e) => scrollToSection(e, "kenangan")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Kenangan</a>
+              <a href="#jadwal" onClick={(e) => scrollToSection(e, "jadwal")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Jadwal</a>
+              <a href="#pesan" onClick={(e) => scrollToSection(e, "pesan")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Pesan</a>
+              {announcements.length > 0 && (
+                <a href="#pengumuman" onClick={(e) => scrollToSection(e, "pengumuman")} className={`text-sm font-medium transition-colors hover:text-primary ${isScrolled ? "text-foreground/80" : "text-white/90 drop-shadow-sm hover:text-white"}`}>Info</a>
+              )}
+            </div>
+            <Link href="/admin" className="text-sm font-semibold px-3 py-1.5 rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors shadow-sm">
+              Admin
+            </Link>
           </div>
         </div>
       </motion.nav>
