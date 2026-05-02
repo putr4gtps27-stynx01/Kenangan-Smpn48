@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "8bzAw6DBw0hxFjI52wqbn"
@@ -24,3 +23,9 @@ id = "Do1IJZl7jxaPMpsrgo9Nn"
 uri = "file://artifacts/smpn48/src/assets/gallery-3.png"
 type = "image"
 title = "Graduation details"
+
+[[outputs]]
+id = "erObRnSrMmPp5lCpLPRpt"
+uri = "file://smpn48-source.tar.gz"
+type = "unspecified"
+title = "Source Code SMPN 48 Makassar"
