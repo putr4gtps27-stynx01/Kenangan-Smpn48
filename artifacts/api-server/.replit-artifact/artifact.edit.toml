@@ -1,0 +1,15 @@
+id = "3B4_FFSkEVBkAeYMFRJ2e"
+kind = "api"
+title = "API Server"
+
+[[services]]
+name = "API Server"
+localPort = 8080
+paths = ["/api"]
+
+[services.commands]
+build = "pnpm --filter @workspace/api-server run build"
+start = "pnpm --filter @workspace/api-server run start"
+
+[services.env]
+PORT = "8080"
